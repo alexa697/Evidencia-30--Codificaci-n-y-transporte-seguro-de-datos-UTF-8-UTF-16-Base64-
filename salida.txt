@@ -1,0 +1,24 @@
+=== E29: Codificación y transporte seguro de datos ===
+
+Texto original: Canción №1 — café ☕️
+Número de caracteres: 20
+Bytes (UTF-8): 30
+Bytes (UTF-16): 42
+UTF-8 (hex, primeros 12): 43616e6369c3b36e20e28496
+UTF-16 (hex, primeros 12): fffe430061006e0063006900
+
+Intento de decodificar bytes malformados con UTF-8:
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+Con errors='replace': ��a
+Con errors='ignore': a
+
+Calculando hash SHA-256 del archivo original...
+SHA-256 original: b63fc15744dd0b3f4c3cba251a753e8368f8cc7a47c5009d53a3c20e5950897d
+
+Codificando archivo a Base64 y guardando en sample_b64.txt
+Archivo codificado guardado.
+Decodificando Base64 y reconstruyendo archivo en sample_rebuilt.jpg
+Reconstrucción completada.
+SHA-256 reconstruido: b63fc15744dd0b3f4c3cba251a753e8368f8cc7a47c5009d53a3c20e5950897d
+
+Éxito: los hashes coinciden. La reconstrucción fue íntegra.
